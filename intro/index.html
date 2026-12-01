@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="소개, 관심 분야, 학력과 작업을 담은 개인 홈페이지">
+<title>홍길동 | 개인 홈페이지</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="home">
+<header class="top"><div class="bar">
+<a class="brand" href="#home"><span class="mark" aria-hidden="true">H</span> 홍길동</a>
+<nav aria-label="주 메뉴"><a class="current" href="#home">홈</a><a href="#work">작업</a><a href="#contact">연락처</a></nav>
+</div></header>
+<main class="layout">
+<aside class="profile" aria-labelledby="name">
+<div class="portrait" aria-hidden="true"><span>H</span></div>
+<h1 id="name">홍길동</h1>
+<p class="english" lang="en">Gildong Hong</p>
+<p class="role">전공 또는 직무 · 소속 기관</p>
+<div class="profile-links"><a href="#contact">연락처</a><a href="#education">학력</a></div>
+</aside>
+<div class="content">
+<section class="panel intro" id="about">
+<h2>소개</h2>
+<p class="lead">안녕하세요, 홍길동입니다.</p>
+<p>데이터를 통해 일상의 문제를 이해하고, 그 결과를 누구나 쉽게 활용할 수 있는 도구로 만드는 데 관심이 있습니다.</p>
+<p>이곳에 제가 공부하는 분야와 진행한 작업을 정리합니다.</p>
+<ul class="tags" aria-label="관심 분야"><li>데이터 시각화</li><li>사용자 경험</li><li>웹 개발</li></ul>
+</section>
+<section class="panel" id="education">
+<h2>학력</h2>
+<div class="education"><div><h3>대학교 이름</h3><p>전공 및 학위</p></div><span>입학 연도 – 졸업 연도</span></div>
+</section>
+<section class="panel" id="work">
+<h2>프로젝트 및 논문</h2>
+<div class="filters" role="group" aria-label="작업 유형 필터" hidden>
+<button type="button" aria-pressed="true" data-filter="all">전체</button><button type="button" aria-pressed="false" data-filter="project">프로젝트</button><button type="button" aria-pressed="false" data-filter="paper">논문</button>
+</div>
+<article class="work" data-kind="project">
+<div class="figure chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div><span class="type">예시 프로젝트</span><h3>데이터 탐색 대시보드</h3><p>지표의 변화와 지역별 차이를 한 화면에서 비교할 수 있는 대시보드입니다.</p></div>
+</article>
+<article class="work" data-kind="paper">
+<div class="figure paper" aria-hidden="true"><i></i><i></i><i></i></div>
+<div><span class="type">예시 논문</span><h3>시각화 방식에 따른 정보 이해도 비교</h3><p>같은 데이터를 서로 다른 차트로 표현했을 때 정보를 얼마나 정확히 읽는지 살펴봅니다.</p></div>
+</article>
+</section>
+<section class="panel" id="contact">
+<h2>연락처</h2>
+<p>이메일은 실제 주소로 교체할 수 있습니다.</p>
+<code>hello@example.com</code>
+</section>
+<footer>홍길동 · 개인 홈페이지 예시</footer>
+</div>
+</main>
+</body>
+</html>
