@@ -39,6 +39,7 @@ h1 span:nth-child(3){color:var(--lime)}
 .project{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,75px);align-items:center;border-top:1px solid var(--line);padding-block:34px}
 .flip>.visual{order:2}
 .visual{aspect-ratio:1.65;min-width:0;display:grid;place-items:center;overflow:hidden}
+.photo{aspect-ratio:1926 / 1752}
 .photo img{width:100%;height:100%;object-fit:cover}
 .logs{background:repeating-linear-gradient(135deg,transparent 0 14px,#ffffff16 15px 16px),#553686;color:#fff}
 .funding{color:#191323;background:repeating-radial-gradient(ellipse at bottom right,transparent 0 15px,#19132323 16px 17px),var(--lime)}
@@ -107,4 +108,28 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
     padding-inline: 8px;
     gap: 5px;
   }
+}
+
+.intro h2,
+.project-copy h3,
+.about-lead {
+  text-wrap: balance;
+}
+
+.intro p,
+.project-copy p,
+.about p,
+.about dd,
+.contact p {
+  text-wrap: pretty;
+}
+
+:lang(ko) .intro h2,
+:lang(ko) .intro p,
+:lang(ko) .project-copy p,
+:lang(ko) .about p,
+:lang(ko) .about dd,
+:lang(ko) .contact p {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
