@@ -76,3 +76,35 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 .about,.contact,.work{padding-block:48px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.top-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.language-switch {
+  gap: 6px;
+  padding-inline: 10px;
+}
+.language-switch .globe {
+  font-size: 1rem;
+  line-height: 1;
+}
+.language-switch span[lang] {
+  color: inherit;
+  font-size: .875rem;
+}
+:lang(ko) .project h3,
+:lang(ko) .section-head h2,
+:lang(ko) .about h2,
+:lang(ko) .contact h2 {
+  letter-spacing: -.045em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 380px) {
+  .top-actions .button {
+    padding-inline: 8px;
+    gap: 5px;
+  }
+}
