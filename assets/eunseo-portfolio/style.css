@@ -133,3 +133,50 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+
+.discovery {
+  color: var(--deep);
+  background: repeating-radial-gradient(ellipse at top left, transparent 0 17px, #17132326 18px 19px), #bb9aff;
+}
+.discovery div {
+  font-weight: 900;
+  letter-spacing: -.08em;
+  font-size: clamp(2.7rem, 7vw, 6.2rem);
+  line-height: 1;
+  text-align: center;
+}
+.research {
+  padding-block: clamp(48px, 7vw, 86px);
+  background: var(--deep);
+  border-top: 1px solid var(--line);
+}
+.research h2 {
+  margin: 12px 0 26px;
+  font-size: clamp(2.5rem, 6vw, 5.5rem);
+  line-height: 1.05;
+  letter-spacing: -.065em;
+  text-wrap: balance;
+}
+.research h2 span { color: var(--lime); }
+.research article {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+.research h3 {
+  font-size: clamp(1.45rem, 4vw, 2.35rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.research article p {
+  color: var(--muted);
+  max-width: 65ch;
+  margin: 12px 0 20px;
+  text-wrap: pretty;
+}
+:lang(ko) .research article p {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 840px) {
+  .top nav { gap: clamp(12px, 2.5vw, 20px); }
+}
