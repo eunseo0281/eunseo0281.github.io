@@ -1,7 +1,7 @@
 ---
 layout: about
 title: about
-permalink: /
+permalink: /about/
 subtitle: >
   <a href='#'>서울대학교</a> |
   <a href='#'>인문대학</a> |
