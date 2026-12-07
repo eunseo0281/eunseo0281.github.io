@@ -198,3 +198,42 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   text-decoration: underline;
   text-underline-offset: .16em;
 }
+
+.case-slide {
+  margin: 1.5rem 0 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #675585;
+  background: #211833;
+}
+.case-slide h4 {
+  margin: 0;
+  font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.case-slide ol {
+  display: grid;
+  gap: .75rem;
+  margin-block: 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+.case-slide li {
+  display: grid;
+  gap: .2rem;
+  padding: .65rem .85rem;
+  border-inline-start: 2px solid var(--violet);
+  background: var(--deep);
+}
+.case-slide li span,
+.case-slide figcaption {
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.case-slide figcaption {
+  font-size: .875rem;
+}
+:lang(ko) .case-slide {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
