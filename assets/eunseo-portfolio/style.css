@@ -180,3 +180,12 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 @media (max-width: 840px) {
   .top nav { gap: clamp(12px, 2.5vw, 20px); }
 }
+
+#focus article + article {
+  margin-top: 22px;
+}
+#focus article p a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
