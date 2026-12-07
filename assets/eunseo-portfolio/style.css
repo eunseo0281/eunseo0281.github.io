@@ -190,7 +190,7 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   text-underline-offset: .16em;
 }
 
-.build-reflection a {
+.work-method-example a {
   color: var(--lime);
   text-decoration: underline;
   text-underline-offset: .16em;
@@ -233,4 +233,22 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 :lang(ko) .case-slide {
   word-break: keep-all;
   overflow-wrap: anywhere;
+}
+
+.work-methods > div {
+  padding-block: 1rem;
+}
+.about .work-method-summary {
+  color: var(--text);
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+.work-method-example {
+  margin-top: .45rem;
+}
+@media (max-width: 520px) {
+  .work-methods > div {
+    grid-template-columns: 1fr;
+    gap: .35rem;
+  }
 }
