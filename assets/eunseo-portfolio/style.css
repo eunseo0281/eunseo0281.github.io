@@ -252,3 +252,49 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
     gap: .35rem;
   }
 }
+
+.top nav { gap: clamp(.7rem, 2.2vw, 1.65rem); }
+.top nav .nav-linkedin { color: var(--lime); font-weight: 700; }
+.hero { align-items: center; padding-block: clamp(2.5rem, 6vw, 5.5rem); }
+.hero h1 { font-size: clamp(3.3rem, 9vw, 8.75rem); }
+.intro { padding: 0; }
+.focus-brief {
+  display: grid;
+  grid-template-columns: minmax(8rem, .4fr) 1fr;
+  gap: .5rem 1.5rem;
+  border-top: 1px solid var(--line);
+  padding-block: 1.25rem;
+}
+.focus-brief h2 { font-size: 1.15rem; }
+.focus-brief ul { display: grid; gap: .35rem; list-style: none; margin: 0; padding: 0; }
+.focus-brief a { color: var(--muted); text-decoration: underline; text-underline-offset: .15em; }
+#work, #research, #about { padding-block: clamp(2rem, 5vw, 3.75rem); }
+#work .section-head { margin-bottom: 1.25rem; }
+#work .project {
+  grid-template-columns: minmax(9.5rem, .33fr) minmax(0, 1fr);
+  gap: .85rem clamp(1.2rem, 4vw, 3rem);
+  align-items: start;
+  padding-block: 1.25rem;
+}
+#work .visual {
+  order: 0;
+  min-height: 0;
+  aspect-ratio: auto;
+  padding: .75rem;
+  color: var(--violet);
+  background: none;
+  border: 1px solid var(--line);
+}
+#work .visual div { font-size: clamp(2rem, 4vw, 3.35rem); }
+#work .visual small { margin-top: .4rem; color: var(--muted); }
+#work .project h3 { font-size: clamp(1.45rem, 3vw, 2.35rem); margin-block: .3rem .55rem; }
+#work .project details { margin-top: .65rem; }
+.additional-work { padding-block: 0 2rem; }
+.contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; }
+.contact h2 { font-size: 1.35rem; margin: 0; letter-spacing: -.02em; }
+@media (max-width: 620px) {
+  .focus-brief, #work .project { grid-template-columns: 1fr; }
+  #work .visual { justify-self: start; }
+  #work .visual div { text-align: start; }
+  #work .visual small { display: inline-block; margin-inline-start: .45rem; }
+}
