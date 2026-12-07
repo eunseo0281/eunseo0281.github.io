@@ -190,9 +190,6 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   text-underline-offset: .16em;
 }
 
-.build-reflection {
-  margin-top: 18px;
-}
 .build-reflection a {
   color: var(--lime);
   text-decoration: underline;
