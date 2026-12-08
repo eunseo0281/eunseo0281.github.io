@@ -400,3 +400,53 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   text-decoration: underline;
   text-underline-offset: .15em;
 }
+
+.home-main { max-width: 980px; }
+.home-intro { padding-block: clamp(2.75rem, 7vw, 6rem); }
+.home-motto {
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+.home-intro h1 {
+  display: block;
+  max-width: 25ch;
+  margin: .55rem 0 1.4rem;
+  font-size: clamp(2.15rem, 5.6vw, 4.6rem);
+  line-height: 1.12;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+:lang(ko) .home-intro h1 { word-break: keep-all; overflow-wrap: anywhere; }
+.feature-list > h2 { margin-bottom: .6rem; font-size: 1.4rem; }
+.feature-row {
+  display: grid;
+  grid-template-columns: minmax(10rem, .85fr) minmax(0, 1.6fr) auto;
+  align-items: baseline;
+  gap: .5rem 1.4rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+.feature-row h3 { font-size: 1.2rem; line-height: 1.25; }
+.feature-meta { margin-top: .25rem; font-size: .875rem; color: var(--muted); }
+.feature-summary { color: var(--muted); text-wrap: pretty; }
+.feature-row .case-link { margin-top: 0; white-space: nowrap; }
+.home-more {
+  justify-content: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1.75rem;
+  margin-block: 1.5rem 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.home-more a { display: grid; gap: .2rem; }
+.home-more strong { color: var(--text); }
+.home-more a:hover strong { color: var(--lime); }
+.home-more span { font-size: .875rem; }
+@media (max-width: 700px) {
+  .feature-row { grid-template-columns: minmax(0, 1fr); }
+  .feature-row .case-link { width: fit-content; }
+  .home-more { align-items: flex-start; }
+}
