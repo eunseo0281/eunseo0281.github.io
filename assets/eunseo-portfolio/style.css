@@ -352,11 +352,19 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 
 .case-visuals { margin-top: 2rem; }
 .case-visuals > h2 { margin-bottom: .8rem; }
-.source-gallery figure { align-self: start; }
+.source-gallery {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+}
+.source-gallery figure { min-width: 0; }
 .source-gallery a { display: block; }
 .source-gallery img {
+  display: block;
+  width: auto;
+  max-width: 100%;
   height: auto;
   aspect-ratio: auto;
+  margin-inline: auto;
   object-fit: contain;
   background: #fff;
 }
