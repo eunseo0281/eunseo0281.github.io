@@ -362,6 +362,11 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   .source-gallery { grid-auto-columns: 82%; gap: .65rem; }
 }
 
+.case-gallery.slide-gallery { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+.slide-gallery a { display: block; }
+.slide-gallery img { aspect-ratio: auto; height: auto; object-fit: contain; }
+.slide-gallery figcaption p { color: var(--muted); margin-top: .3rem; }
+
 .about-story .case-heading h1 { margin-top: 0; }
 .story-section { padding-top: 1.5rem; }
 .story-section + .story-section { border-top: 1px solid var(--line); margin-top: 1.5rem; }
