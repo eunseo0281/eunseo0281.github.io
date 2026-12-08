@@ -350,21 +350,35 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   .case-body .case-slide ol, .case-gallery { grid-template-columns: 1fr; }
 }
 
-.case-visuals { margin-top: 2rem; }
-.case-visuals > h2 { margin-bottom: .8rem; }
+.case-visuals { margin-top: 2.5rem; }
+.gallery-hint { margin: .25rem 0 .8rem; color: var(--muted); }
 .source-gallery {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.75rem;
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 38%;
+  gap: .85rem;
+  padding: .25rem .25rem .75rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: .25rem;
+  scrollbar-color: var(--violet) var(--deep);
 }
-.source-gallery figure { min-width: 0; }
+.source-gallery:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 3px;
+}
+.source-gallery figure {
+  min-width: 0;
+  scroll-snap-align: start;
+}
 .source-gallery img {
   display: block;
-  width: auto;
+  width: 100%;
   height: auto;
-  max-width: 100%;
-  max-height: 62vh;
-  max-height: 62svh;
-  aspect-ratio: auto;
+  aspect-ratio: 4 / 3;
   object-fit: contain;
-  margin-inline: auto;
+  background: var(--deep);
+}
+@media (max-width: 620px) {
+  .source-gallery { grid-auto-columns: 46%; gap: .65rem; }
 }
