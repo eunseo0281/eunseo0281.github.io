@@ -390,3 +390,13 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 .story-section > h3 { font-size: 1rem; color: var(--muted); }
 .story-section > p strong, .story-section .work-method-summary { color: var(--text); }
 .story-section .work-methods { margin-top: .75rem; }
+
+.personal-values { margin-bottom: 1.5rem; }
+.personal-values h3 { margin-bottom: .65rem; }
+.personal-values p { max-width: 68ch; color: var(--muted); text-wrap: pretty; }
+.personal-values p + p { margin-top: .8rem; }
+.personal-values a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
