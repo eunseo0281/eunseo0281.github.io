@@ -402,6 +402,10 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   letter-spacing: -.04em;
   text-wrap: balance;
 }
+:lang(en) .home-intro h1 { max-width: none; text-wrap: wrap; }
+@media (max-width: 480px) {
+  :lang(en) .home-intro h1 { font-size: clamp(1.45rem, 7.5vw, 2.15rem); }
+}
 :lang(ko) .home-intro h1 {
   line-height: 1.23;
   letter-spacing: -.015em;
