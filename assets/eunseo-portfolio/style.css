@@ -408,6 +408,7 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+.home-about-teaser { max-width: 58ch; margin-bottom: 1rem; color: var(--muted); text-wrap: pretty; }
 .project-index > h2 {
   margin-bottom: 1.2rem;
   font-size: clamp(1.45rem, 3vw, 1.95rem);
