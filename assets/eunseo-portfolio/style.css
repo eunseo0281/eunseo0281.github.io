@@ -349,3 +349,15 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 @media (max-width: 620px) {
   .case-body .case-slide ol, .case-gallery { grid-template-columns: 1fr; }
 }
+
+.case-visuals { margin-top: 2rem; }
+.case-visuals > h2 { margin-bottom: .8rem; }
+.source-gallery figure { align-self: start; }
+.source-gallery a { display: block; }
+.source-gallery img {
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: #fff;
+}
+.source-gallery a:hover img { outline: 2px solid var(--lime); outline-offset: 2px; }
