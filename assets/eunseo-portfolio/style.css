@@ -362,7 +362,7 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   .source-gallery { grid-auto-columns: 82%; gap: .65rem; }
 }
 
-.case-gallery.slide-gallery { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+.slide-gallery { grid-auto-columns: 85%; }
 .slide-gallery a { display: block; }
 .slide-gallery img { aspect-ratio: auto; height: auto; object-fit: contain; }
 .slide-gallery figcaption p { color: var(--muted); margin-top: .3rem; }
