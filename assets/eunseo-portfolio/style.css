@@ -196,45 +196,6 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   text-underline-offset: .16em;
 }
 
-.case-slide {
-  margin: 1.5rem 0 0;
-  padding: clamp(1rem, 3vw, 1.75rem);
-  border: 1px solid #675585;
-  background: #211833;
-}
-.case-slide h4 {
-  margin: 0;
-  font-size: clamp(1.15rem, 2.4vw, 1.55rem);
-  line-height: 1.25;
-  text-wrap: balance;
-}
-.case-slide ol {
-  display: grid;
-  gap: .75rem;
-  margin-block: 1.25rem;
-  padding: 0;
-  list-style: none;
-}
-.case-slide li {
-  display: grid;
-  gap: .2rem;
-  padding: .65rem .85rem;
-  border-inline-start: 2px solid var(--violet);
-  background: var(--deep);
-}
-.case-slide li span,
-.case-slide figcaption {
-  color: var(--muted);
-  text-wrap: pretty;
-}
-.case-slide figcaption {
-  font-size: .875rem;
-}
-:lang(ko) .case-slide {
-  word-break: keep-all;
-  overflow-wrap: anywhere;
-}
-
 .work-methods > div {
   padding-block: 1rem;
 }
@@ -322,15 +283,22 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
 .case-heading > p:last-child, .case-body > p { color: var(--muted); }
 .case-body > h2 { margin-top: 1.75rem; }
 .case-body > p { margin: .5rem 0 1.25rem; max-width: 68ch; text-wrap: pretty; }
-.case-body .case-slide ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.case-body .case-slide li { align-content: start; }
+.case-bullets {
+  margin: .55rem 0 1.25rem;
+  padding-inline-start: 1.25em;
+  max-width: 64ch;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.case-bullets li + li { margin-top: .35rem; }
+.case-bullets li::marker { color: var(--lime); }
 .case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .case-gallery figure { margin: 0; }
 .case-gallery img { width: 100%; aspect-ratio: 1.2; object-fit: cover; display: block; }
-.case-gallery figcaption { padding-top: .35rem; color: var(--muted); }
-:lang(ko) .case-heading, :lang(ko) .case-body { word-break: keep-all; overflow-wrap: anywhere; }
+.case-gallery figcaption { padding-top: .35rem; color: var(--muted); text-wrap: pretty; }
+:lang(ko) :is(.case-heading, .case-body, .case-visuals) { word-break: keep-all; overflow-wrap: anywhere; }
 @media (max-width: 620px) {
-  .case-body .case-slide ol, .case-gallery { grid-template-columns: 1fr; }
+  .case-gallery { grid-template-columns: 1fr; }
 }
 
 .case-visuals { margin-top: 2.5rem; }
@@ -421,16 +389,16 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   color: var(--muted);
   font-size: .875rem;
 }
-.project-group ul {
+.project-list {
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.project-group li {
+.project-list > li {
   border-top: 1px solid var(--line);
   scroll-margin-block-start: 1rem;
 }
-.project-group li:target { background: var(--deep); }
+.project-list > li:target { background: var(--deep); }
 .project-overview-link {
   display: block;
   padding-block: .7rem;
@@ -452,13 +420,16 @@ h1{font-size:clamp(4.2rem,19vw,8.5rem)}
   color: var(--muted);
   font-size: .8125rem;
 }
-.project-overview-link p {
-  margin-top: .25rem;
+.project-summary {
+  margin: .25rem 0 0;
+  padding-inline-start: 1.12em;
+  list-style-type: disc;
   color: var(--muted);
   line-height: 1.45;
   text-wrap: pretty;
 }
-:lang(ko) .project-overview-link p { word-break: keep-all; overflow-wrap: anywhere; }
+.project-summary li::marker { color: var(--lime); }
+:lang(ko) :is(.project-summary, .group-description) { word-break: keep-all; overflow-wrap: anywhere; }
 .home-about {
   margin-block: 1.5rem 2.5rem;
   padding-top: .65rem;
