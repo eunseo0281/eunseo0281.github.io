@@ -2,8 +2,9 @@
 // The homepage reads and writes the same localStorage key, so the choice follows the visitor across pages.
 (function () {
   var root = document.documentElement, t;
-  try { t = localStorage.getItem('theme'); } catch (e) {}
-  root.dataset.theme = t || 'light'; // light is the default look
+  // own key: the site's al-folio template already uses 'theme' (with values like 'system')
+  try { t = localStorage.getItem('eunseo-theme'); } catch (e) {}
+  root.dataset.theme = t === 'dark' ? 'dark' : 'light'; // light is the default look
 
   document.addEventListener('DOMContentLoaded', function () {
     var slot = document.querySelector('.top-actions');
@@ -17,7 +18,7 @@
     b.addEventListener('click', function () {
       var n = root.dataset.theme === 'dark' ? 'light' : 'dark';
       root.dataset.theme = n;
-      try { localStorage.setItem('theme', n); } catch (e) {}
+      try { localStorage.setItem('eunseo-theme', n); } catch (e) {}
     });
     slot.insertBefore(b, slot.firstChild);
   });
