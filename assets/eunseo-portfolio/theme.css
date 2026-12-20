@@ -1,0 +1,31 @@
+/* New look for the inner pages (About, project pages), loaded after style.css.
+   Both themes follow the lavender mock-up: light = lavender, dark = the same at night (deep navy, blue and violet). */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+@import url("https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css");
+
+body{font-family:Manrope,Pretendard,"Noto Sans KR",system-ui,sans-serif;transition:background-color .4s,color .4s}
+:lang(ko) body{font-family:Pretendard,Manrope,system-ui,sans-serif;word-break:keep-all}
+.button{border-radius:999px}
+.accent,.accent:hover,.skip,.funding{color:#fff}
+.accent:hover{background:var(--violet);border-color:var(--violet)}
+
+[data-theme=light]{color-scheme:light;--ink:#f6f7fd;--deep:#eceefb;--text:#1d1d2b;--muted:#5d6180;--line:rgba(120,130,200,.3);--lime:#6a5cf0;--violet:#4f8dff}
+[data-theme=light] body{background:radial-gradient(circle at 8% 35%,#dfe5ff,transparent 38%),radial-gradient(circle at 92% 0,#ece2ff,transparent 40%),var(--ink) fixed}
+[data-theme=light] .button{border-color:rgba(120,130,200,.45);background:rgba(255,255,255,.6)}
+[data-theme=light] .art{background:radial-gradient(ellipse at 57% 55%,#c9c2ff 0%,#e3e0ff 48%,#f6f7fd 76%)}
+[data-theme=light] .logs{background:repeating-linear-gradient(135deg,transparent 0 14px,#ffffff26 15px 16px),#6a5cf0}
+
+[data-theme=dark]{color-scheme:dark;--ink:#070915;--deep:#0b0e22;--text:#f0f2ff;--muted:#9097c4;--line:rgba(150,160,255,.2);--lime:#a78bff;--violet:#7cc4ff}
+[data-theme=dark] body{background:radial-gradient(circle at 8% 35%,rgba(43,59,176,.45),transparent 38%),radial-gradient(circle at 92% 0,rgba(90,47,176,.45),transparent 40%),radial-gradient(circle at 70% 100%,rgba(15,93,138,.35),transparent 40%),var(--ink) fixed}
+[data-theme=dark] .button{border-color:rgba(150,160,255,.26);background:rgba(22,26,54,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+[data-theme=dark] .accent{background:linear-gradient(135deg,#4f7dff,#9b7bff);border-color:transparent}
+[data-theme=dark] .art{background:radial-gradient(ellipse at 57% 55%,#3b3ea8 0%,#151a45 48%,#070915 76%)}
+[data-theme=dark] .rings{background:repeating-radial-gradient(ellipse at center,transparent 0 10px,#9fb4ff 11px,transparent 12px 15px)}
+[data-theme=dark] .logs{background:repeating-linear-gradient(135deg,transparent 0 14px,#ffffff12 15px 16px),#3a3490}
+
+/* dark / light toggle added by theme.js */
+.theme-toggle{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);display:inline-grid;place-items:center;cursor:pointer}
+.theme-toggle:hover{border-color:var(--lime);color:var(--lime)}
+.theme-toggle svg{width:20px;height:20px}
+.theme-toggle .moon,[data-theme=dark] .theme-toggle .sun{display:none}
+[data-theme=dark] .theme-toggle .moon{display:block}
